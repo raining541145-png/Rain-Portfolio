@@ -1,0 +1,641 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        var _vm = localStorage.getItem("portfolioViewMode");
+        document.documentElement.setAttribute("data-view-mode", _vm === "guest" || _vm === "recruit" ? _vm : "recruit");
+      } catch (e) {
+        document.documentElement.setAttribute("data-view-mode", "recruit");
+      }
+    </script>
+    <script>
+      (function () {
+        try {
+          var h = location.hash;
+          if (h && h.length > 1 && h !== "#top") return;
+          var raw = sessionStorage.getItem("portfolioIndexScrollY");
+          if (raw == null || raw === "") return;
+          var y = parseInt(raw, 10);
+          if (!y || y < 1) return;
+          document.documentElement.classList.add("portfolio-scroll-restore-pending");
+          if ("scrollRestoration" in history) history.scrollRestoration = "manual";
+        } catch (e) {}
+      })();
+    </script>
+    <title>个人作品集 | Portfolio</title>
+    <meta name="description" content="个人作品集：绘本、插画、摄影、品牌、海报、Logo、AI辅助设计" />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,500;0,9..144,600;0,9..144,700;1,9..144,500;1,9..144,600&family=Noto+Serif+SC:wght@400;500&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500;1,600&display=swap" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet" />
+    <link href="./assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top app-navbar">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="./index.html">
+          Portfolio<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="topNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" data-nav href="./index.html">首页</a></li>
+            <li class="nav-item"><a class="nav-link" href="#about">关于</a></li>
+            <li class="nav-item"><a class="nav-link" href="#categories">分类</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="hero">
+      <!-- 仅 Header 背景区：裁剪在 hero 内 -->
+      <div class="hero-flowers" id="heroFlowersLayer" aria-hidden="true">
+        <button type="button" class="page-flower" data-flower="0" data-flower-color="blue" aria-label="装饰花，点击可重新分配三朵花大小">
+          <span class="page-flower-inner">
+            <svg class="page-flower-svg" viewBox="0 0 100 100" width="100" height="100" focusable="false" aria-hidden="true">
+              <g transform="translate(50 50)" fill="#8FA6F0">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </svg>
+          </span>
+        </button>
+        <button type="button" class="page-flower" data-flower="1" data-flower-color="green" aria-label="装饰花，点击可重新分配三朵花大小">
+          <span class="page-flower-inner">
+            <svg class="page-flower-svg" viewBox="0 0 100 100" width="100" height="100" focusable="false" aria-hidden="true">
+              <g transform="translate(50 50)" fill="#B4E06A">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </svg>
+          </span>
+        </button>
+        <button type="button" class="page-flower" data-flower="2" data-flower-color="yellow" aria-label="装饰花，点击可重新分配三朵花大小">
+          <span class="page-flower-inner">
+            <svg class="page-flower-svg" viewBox="0 0 100 100" width="100" height="100" focusable="false" aria-hidden="true">
+              <g transform="translate(50 50)" fill="#FFE566">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </svg>
+          </span>
+        </button>
+      </div>
+      <div class="container hero-content">
+        <div class="hero-inner text-center" data-animate="in-left">
+          <h1 class="hero-title" id="heroTitle">
+            <span class="hero-title-line hero-title-line--welcome">
+              <span class="hero-title-word">Welcome</span>
+            </span>
+            <span class="hero-title-line hero-title-line--sub">
+              <span class="hero-title-word hero-title-word--soft">to</span>
+              <span class="hero-title-word hero-title-word--soft">my</span>
+              <span class="hero-title-word hero-title-word--world">world</span>
+              <span class="hero-title-tilde" aria-hidden="true">~</span>
+            </span>
+          </h1>
+          <p class="hero-subtitle mx-auto">欢迎光顾我的主页~</p>
+          <div class="d-flex flex-wrap justify-content-center align-items-center gap-2 mt-3">
+            <a class="btn btn-hero-lilac px-4" href="#categories">浏览分类</a>
+            <a class="btn btn-hero-lilac btn-hero-lilac--ghost px-4" href="#about">了解我</a>
+          </div>
+        </div>
+      </div>
+    </header>
+
+    <main class="container-xxl pb-5">
+      <section id="about" class="pb-3 section-about" data-animate="in-left">
+        <svg class="about-flower-sprite" width="0" height="0" aria-hidden="true" focusable="false">
+          <defs>
+            <symbol id="aboutFlowerBlue" viewBox="0 0 100 100">
+              <g transform="translate(50 50)" fill="#8FA6F0">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </symbol>
+            <symbol id="aboutFlowerGreen" viewBox="0 0 100 100">
+              <g transform="translate(50 50)" fill="#B4E06A">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </symbol>
+            <symbol id="aboutFlowerYellow" viewBox="0 0 100 100">
+              <g transform="translate(50 50)" fill="#FFE566">
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(0)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(60)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(120)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(180)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(240)" />
+                <rect x="-7" y="-44" width="14" height="44" rx="1" transform="rotate(300)" />
+              </g>
+            </symbol>
+          </defs>
+        </svg>
+        <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-2">
+          <div>
+            <h2 class="section-title mb-0">About me</h2>
+            <div class="section-kicker">关于我</div>
+          </div>
+        </div>
+
+        <div class="about-grid about-flip-stage" id="aboutFlipStage">
+          <article class="glass-card about-card about-guest-placeholder about-flip-face about-flip-face--guest" aria-label="游客模式下关于区域的说明">
+            <div class="about-card-flowers" aria-hidden="true">
+              <span class="about-card-flower about-card-flower--lg" style="left: 6%; top: 14%; --about-flower-rot: -10deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--lg" style="left: 88%; top: 26%; --about-flower-rot: 22deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+              <span class="about-card-flower about-card-flower--lg" style="left: 48%; top: 90%; --about-flower-rot: -16deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 78%; top: 8%; --about-flower-rot: 14deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 10%; top: 70%; --about-flower-rot: -20deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 92%; top: 64%; --about-flower-rot: 8deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 36%; top: 6%; --about-flower-rot: -6deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 24%; top: 46%; --about-flower-rot: 18deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 66%; top: 38%; --about-flower-rot: -12deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+            </div>
+            <div class="about-guest-placeholder__inner">
+              <p class="about-guest-placeholder__lead">
+                当前为<strong>游客浏览模式</strong>：个人档案与联系方式已隐藏，便于对外分享时保护隐私。
+              </p>
+              <p class="about-guest-placeholder__hint">
+                招聘方或需要完整资料时，请点击导航栏右侧的「求职」切换为求职模式。
+              </p>
+            </div>
+          </article>
+          <article class="glass-card about-card about-reveal about-flip-face about-flip-face--recruit">
+            <div class="about-card-flowers" aria-hidden="true">
+              <span class="about-card-flower about-card-flower--lg" style="left: 14%; top: 16%; --about-flower-rot: -8deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--lg" style="left: 86%; top: 22%; --about-flower-rot: 24deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+              <span class="about-card-flower about-card-flower--lg" style="left: 46%; top: 82%; --about-flower-rot: -14deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 50%; top: 28%; --about-flower-rot: 11deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 26%; top: 50%; --about-flower-rot: -18deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+              <span class="about-card-flower about-card-flower--md" style="left: 58%; top: 48%; --about-flower-rot: 7deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 42%; top: 44%; --about-flower-rot: -5deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerBlue" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 76%; top: 60%; --about-flower-rot: 16deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerYellow" /></svg></span>
+              <span class="about-card-flower about-card-flower--sm" style="left: 20%; top: 72%; --about-flower-rot: -11deg"><svg class="about-card-flower__svg" viewBox="0 0 100 100" focusable="false" aria-hidden="true"><use href="#aboutFlowerGreen" /></svg></span>
+            </div>
+            <div class="about-card-inner">
+              <!-- 小屏需头像在 DOM 前序，配合 float:right 才能让正文环绕，避免头像独占一行 -->
+              <aside class="about-aside-top-right" aria-label="头像">
+                <figure class="about-portrait-frame mb-0">
+                  <img
+                    class="about-portrait"
+                    src="./assets/img/about-portrait.webp"
+                    width="512"
+                    height="512"
+                    alt="自画像 Rosin"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                  <figcaption class="visually-hidden">个人形象插画</figcaption>
+                </figure>
+                <div class="about-identity">
+                  <div class="about-name">
+                    <span>吴</span>
+                    <span class="about-name-bar" aria-hidden="true"></span>
+                    <span>诗雨</span>
+                  </div>
+                  <div class="about-birth">2004.5.18</div>
+                </div>
+              </aside>
+              <div class="about-main-cols">
+                <div class="about-col about-col--left">
+                  <div class="meta-item">
+                    <div class="meta-label">求职意向</div>
+                    <div class="meta-value">UI / 平面 / 品牌方向</div>
+                  </div>
+                  <div class="meta-item">
+                    <div class="meta-label">联系方式</div>
+                    <ul class="meta-lines list-unstyled mb-0">
+                      <li>邮箱：1942993381@qq.com</li>
+                      <li>电话：15805193798</li>
+                    </ul>
+                  </div>
+                  <div class="meta-item about-self-eval">
+                    <div class="meta-label">自我评价</div>
+                    <p class="about-self-eval-text mb-0">以踏实为底色在实践与思考中，持续精进与成长。</p>
+                  </div>
+                </div>
+                <div class="about-col about-col--mid">
+                  <div class="meta-item">
+                    <div class="meta-label">教育背景</div>
+                    <ul class="meta-lines list-unstyled mb-0">
+                      <li>时间：2022.9 - 2026.6</li>
+                      <li>学校：南京林业大学</li>
+                      <li>专业：视觉传达设计</li>
+                    </ul>
+                  </div>
+                  <div class="meta-item">
+                    <div class="meta-label">工作经历</div>
+                    <ul class="meta-lines list-unstyled mb-0">
+                      <li>时间：2025.6 - 2025.9</li>
+                      <li>公司：南京孩子王儿童用品股份有限公司</li>
+                      <li>职位：平面设计实习生</li>
+                    </ul>
+                  </div>
+                  <div class="meta-item">
+                    <div class="meta-label">技能与特长</div>
+                    <div class="meta-value">Ps / Ai / Figma / Cursor / 摄影 / 插画</div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <section id="categories" class="pt-4" data-animate="in-left">
+        <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+          <div>
+            <h2 class="section-title mb-0">Design Portfolio</h2>
+            <div class="section-kicker">作品分类</div>
+          </div>
+        </div>
+
+        <div class="row g-3 category-mosaic category-mosaic--3 mb-3">
+          <div class="col-6 col-md-4 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/picturebook.html" aria-label="绘本" title="绘本">
+              <article class="category-card h-100">
+                <div class="category-cover">
+                  <img src="./assets/img/picturebook/14-15拼合.webp" alt="绘本：云朵与婴儿主题的平面插图跨页" loading="lazy" decoding="async" />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">绘本</span>
+                    <span class="category-title__en" lang="en">picture book</span>
+                  </h3>
+                  <p class="category-desc">平面插图 + 实体书展示</p>
+                </div>
+              </article>
+            </a>
+          </div>
+          <div class="col-6 col-md-4 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/illustration.html" aria-label="插画" title="插画">
+              <article class="category-card h-100">
+                <div class="category-cover">
+                  <img src="./assets/img/illustration/illustration-01.webp" alt="插画作品预览" loading="lazy" decoding="async" />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">插画</span>
+                    <span class="category-title__en" lang="en">illustration</span>
+                  </h3>
+                  <p class="category-desc">扁平、手绘风格</p>
+                </div>
+              </article>
+            </a>
+          </div>
+          <div class="col-6 col-md-4 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/photography.html" aria-label="摄影" title="摄影">
+              <article class="category-card h-100">
+                <div class="category-cover">
+                  <img src="./assets/img/photography/photo-07.webp" alt="摄影作品预览：樱花与蓝天" loading="lazy" decoding="async" />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">摄影</span>
+                    <span class="category-title__en" lang="en">photography</span>
+                  </h3>
+                  <p class="category-desc">风光摄影</p>
+                </div>
+              </article>
+            </a>
+          </div>
+        </div>
+
+        <div class="row g-3 category-mosaic category-mosaic--4">
+          <div class="col-6 col-md-3 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/poster.html" aria-label="海报设计" title="海报设计">
+              <article class="category-card category-card--mosaic-row2 h-100">
+                <div class="category-cover category-cover--poster-home">
+                  <img
+                    src="./assets/img/poster/梅花改-100.webp"
+                    alt="海报设计预览：宋时意蕴系列梅花主题"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">海报设计</span>
+                    <span class="category-title__en" lang="en">poster design</span>
+                  </h3>
+                  <p class="category-desc">传统元素 · 现代版式</p>
+                </div>
+              </article>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/brand.html" aria-label="品牌设计" title="品牌设计">
+              <article class="category-card category-card--mosaic-row2 h-100">
+                <div class="category-cover category-cover--brand-dual-ip" aria-hidden="true">
+                  <img src="./assets/img/brand/ip-yan-hero.webp" class="category-cover__split-img" alt="" loading="lazy" decoding="async" />
+                  <img src="./assets/img/brand/ip-yi-hero.webp" class="category-cover__split-img" alt="" loading="lazy" decoding="async" />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">品牌设计</span>
+                    <span class="category-title__en" lang="en">brand design</span>
+                  </h3>
+                  <p class="category-desc">理念 · IP · 物料 · 应用</p>
+                </div>
+              </article>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/logo.html" aria-label="Logo 设计" title="Logo 设计">
+              <article class="category-card category-card--mosaic-row2 h-100">
+                <div class="category-cover category-cover--logo-home">
+                  <img
+                    src="./assets/img/logo/标志2.webp"
+                    alt="标志设计预览：Logo 方案"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">标志设计</span>
+                    <span class="category-title__en" lang="en">logo design</span>
+                  </h3>
+                  <p class="category-desc">Logo · Emoji</p>
+                </div>
+              </article>
+            </a>
+          </div>
+          <div class="col-6 col-md-3 category-mosaic-cell">
+            <a class="text-decoration-none text-reset" href="./pages/ai.html" aria-label="AI 辅助设计" title="AI 辅助设计">
+              <article class="category-card category-card--mosaic-row2 h-100">
+                <div class="category-cover category-cover--ai-home">
+                  <img
+                    src="./assets/img/ai/海报2.webp"
+                    alt="AI 辅助设计预览：惠安女 IP 插画"
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </div>
+                <div class="category-overlay" aria-hidden="true"></div>
+                <div class="category-body">
+                  <h3 class="category-title">
+                    <span class="category-title__zh">AI 辅助设计</span>
+                    <span class="category-title__en" lang="en">AI-aided design</span>
+                  </h3>
+                  <p class="category-desc">流程 · 展板</p>
+                </div>
+              </article>
+            </a>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div>© <span id="y"></span> Portfolio. </div>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="#top" onclick="window.scrollTo({top:0,behavior:'smooth'}); return false;">回到顶部</a>
+            <button
+              type="button"
+              id="footerContactBtn"
+              class="btn btn-link link-secondary text-decoration-none p-0 align-baseline shadow-none"
+              data-bs-toggle="modal"
+              data-bs-target="#socialModal"
+            >
+              联系我
+            </button>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+          <!-- 仅 Header 背景区：裁剪在 hero 内 -->
+    <div class="modal fade" id="socialModal" tabindex="-1" aria-labelledby="socialModalLabel" aria-hidden="true">
+      <div
+        class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-fullscreen-sm-down modal-xl social-modal-dialog"
+      >
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0 pb-0">
+            <h5 class="modal-title" id="socialModalLabel">联系我 · 社交平台</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="关闭"></button>
+          </div>
+          <div class="modal-body pt-2">
+            <p class="small text-body-secondary mb-2 mb-md-3">
+              以下账号二维码可同时查看；<strong>点击单张可放大</strong>。关闭本窗口请点击右上角或背景外区域。
+            </p>
+            <div class="row g-2 g-sm-3 social-qr-grid">
+              <div class="col-6">
+                <button
+                  type="button"
+                  class="social-qr-cell"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="./assets/img/social/social-1.webp"
+                  data-title="微信"
+                  aria-label="放大查看：微信二维码"
+                >
+                  <img
+                    class="img-fluid rounded-3 border border-white shadow-sm w-100 social-qr-img"
+                    src="./assets/img/social/social-1.webp"
+                    width="400"
+                    height="400"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              </div>
+              <div class="col-6">
+                <button
+                  type="button"
+                  class="social-qr-cell"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="./assets/img/social/social-2.webp"
+                  data-title="QQ"
+                  aria-label="放大查看：QQ二维码"
+                >
+                  <img
+                    class="img-fluid rounded-3 border border-white shadow-sm w-100 social-qr-img"
+                    src="./assets/img/social/social-2.webp"
+                    width="400"
+                    height="400"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              </div>
+              <div class="col-6">
+                <button
+                  type="button"
+                  class="social-qr-cell"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="./assets/img/social/social-3.webp"
+                  data-title="小红书"
+                  aria-label="放大查看：小红书二维码"
+                >
+                  <img
+                    class="img-fluid rounded-3 border border-white shadow-sm w-100 social-qr-img"
+                    src="./assets/img/social/social-3.webp"
+                    width="400"
+                    height="400"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              </div>
+              <div class="col-6">
+                <button
+                  type="button"
+                  class="social-qr-cell"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="./assets/img/social/social-4.webp"
+                  data-title="抖音"
+                  aria-label="放大查看：抖音二维码"
+                >
+                  <img
+                    class="img-fluid rounded-3 border border-white shadow-sm w-100 social-qr-img"
+                    src="./assets/img/social/social-4.webp"
+                    width="400"
+                    height="400"
+                    alt=""
+                    loading="lazy"
+                    decoding="async"
+                  />
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+          <!-- 仅 Header 背景区：裁剪在 hero 内 -->
+    <div class="modal fade" id="zoomModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" data-zoom-title>预览</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0">
+            <div class="zoom-modal-view position-relative">
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--prev" data-zoom-prev aria-label="上一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M28 12L12 36L28 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--next" data-zoom-next aria-label="下一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M12 12L28 36L12 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-white">
+                <img data-zoom-image alt="preview" style="object-fit: cover; width:100%; height:100%;" />
+              </div>
+            </div>
+            <div class="text-body-secondary mt-2" data-zoom-caption></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>
+      (function () {
+        var root = document.documentElement;
+        if (!root.classList.contains("portfolio-scroll-restore-pending")) return;
+
+        function scrollToStored() {
+          try {
+            var raw = sessionStorage.getItem("portfolioIndexScrollY");
+            if (raw == null || raw === "") return;
+            var y = Math.max(0, parseInt(raw, 10) || 0);
+            var d = document.documentElement;
+            var b = document.body;
+            var sh = Math.max(d.scrollHeight, b.scrollHeight);
+            var maxY = Math.max(0, sh - window.innerHeight);
+            var top = Math.min(y, maxY);
+            try {
+              window.scrollTo({ top: top, left: 0, behavior: "instant" });
+            } catch (e) {
+              window.scrollTo(0, top);
+            }
+            var se = document.scrollingElement || d;
+            if (se) se.scrollTop = top;
+            b.scrollTop = top;
+          } catch (e) {}
+        }
+
+        function reveal() {
+          root.classList.remove("portfolio-scroll-restore-pending");
+        }
+
+        scrollToStored();
+        requestAnimationFrame(function () {
+          scrollToStored();
+        });
+
+        if (document.readyState === "complete") {
+          scrollToStored();
+          reveal();
+        } else {
+          window.addEventListener(
+            "load",
+            function () {
+              scrollToStored();
+              reveal();
+            },
+            { once: true },
+          );
+        }
+
+        window.setTimeout(function () {
+          if (root.classList.contains("portfolio-scroll-restore-pending")) {
+            scrollToStored();
+            reveal();
+          }
+        }, 2500);
+      })();
+    </script>
+    <script>
+      document.getElementById("y").textContent = new Date().getFullYear();
+    </script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="./assets/js/main.js"></script>
+  </body>
+</html>
+

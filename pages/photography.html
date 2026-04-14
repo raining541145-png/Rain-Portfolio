@@ -1,0 +1,163 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        var _vm = localStorage.getItem("portfolioViewMode");
+        document.documentElement.setAttribute("data-view-mode", _vm === "guest" || _vm === "recruit" ? _vm : "recruit");
+      } catch (e) {
+        document.documentElement.setAttribute("data-view-mode", "recruit");
+      }
+    </script>
+    <title>摄影 | Portfolio</title>
+    <meta name="description" content="摄影作品：按色系排列，原图比例缩放错落布局，点击查看完整原图" />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top app-navbar">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="../index.html">
+          Portfolio<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="topNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+            <li class="nav-item"><a class="nav-link" href="./illustration.html">插画</a></li>
+            <li class="nav-item"><a class="nav-link active" data-nav href="./photography.html">摄影</a></li>
+            <li class="nav-item"><a class="nav-link" href="./poster.html">海报</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header" data-animate="in-left">
+      <div class="container">
+        <div class="breadcrumb-lite mb-2">
+          <a class="link-secondary text-decoration-none" href="../index.html">首页</a>
+          <span class="mx-2">/</span>
+          <span>摄影</span>
+        </div>
+        <h1 class="section-title mb-1">摄影 Photography</h1>
+      </div>
+    </header>
+
+    <main class="container pb-5">
+      <section data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">风光摄影</h2>
+            </div>
+          </div>
+
+          <div class="masonry masonry--native-ratio masonry--photo-flow">
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 01" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-01.webp" data-title="摄影 01" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-01.webp" alt="摄影作品 01：建筑与蓝天" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 02" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-02.webp" data-title="摄影 02" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-02.webp" alt="摄影作品 02：海岸" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 03" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-03.webp" data-title="摄影 03" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-03.webp" alt="摄影作品 03：桥与海" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 04" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-04.webp" data-title="摄影 04" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-04.webp" alt="摄影作品 04：棕榈与暮色" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 05" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-05.webp" data-title="摄影 05" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-05.webp" alt="摄影作品 05：雏菊" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 06" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-06.webp" data-title="摄影 06" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-06.webp" alt="摄影作品 06：樱花仰拍" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 07" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-07.webp" data-title="摄影 07" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-07.webp" alt="摄影作品 07：樱花特写" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 08" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-08.webp" data-title="摄影 08" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-08.webp" alt="摄影作品 08：柳枝与云" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 09" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-09.webp" data-title="摄影 09" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-09.webp" alt="摄影作品 09：树冠与天空" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="摄影 10" data-zoomable="true" data-zoom-series="photography" data-zoom-fit="contain" data-src="../assets/img/photography/photo-10.webp" data-title="摄影 10" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/photography/photo-10.webp" alt="摄影作品 10：绣球花" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div>© <span id="y"></span> Portfolio</div>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="../index.html">返回首页</a>
+            <a class="link-secondary" href="./poster.html">下一页：海报</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Zoom Modal (shared) -->
+    <div class="modal fade" id="zoomModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-dialog-scrollable modal-lg">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" data-zoom-title>预览</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0">
+            <div class="zoom-modal-view position-relative">
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--prev" data-zoom-prev aria-label="上一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M28 12L12 36L28 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--next" data-zoom-next aria-label="下一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M12 12L28 36L12 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-white">
+                <img data-zoom-image alt="preview" style="object-fit: cover; width:100%; height:100%;" />
+              </div>
+            </div>
+            <div class="text-body-secondary mt-2" data-zoom-caption></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

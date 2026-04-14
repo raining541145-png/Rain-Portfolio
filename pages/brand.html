@@ -1,0 +1,809 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        var _vm = localStorage.getItem("portfolioViewMode");
+        document.documentElement.setAttribute("data-view-mode", _vm === "guest" || _vm === "recruit" ? _vm : "recruit");
+      } catch (e) {
+        document.documentElement.setAttribute("data-view-mode", "recruit");
+      }
+    </script>
+    <title>品牌设计 | Portfolio</title>
+    <meta name="description" content="品牌设计作品：品牌理念、Logo 设计、IP 形象、应用场景" />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top app-navbar">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="../index.html">
+          Portfolio<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="topNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+            <li class="nav-item"><a class="nav-link active" data-nav href="./brand.html">品牌设计</a></li>
+            <li class="nav-item"><a class="nav-link" href="./illustration.html">插画</a></li>
+            <li class="nav-item"><a class="nav-link" href="./photography.html">摄影</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header" data-animate="in-left">
+      <div class="container">
+        <div class="breadcrumb-lite mb-2">
+          <a class="link-secondary text-decoration-none" href="../index.html">首页</a>
+          <span class="mx-2">/</span>
+          <span>品牌设计</span>
+        </div>
+        <h1 class="section-title mb-1">品牌设计 Brand Design</h1>
+      </div>
+    </header>
+
+    <main id="brand-figma-capture-scope" class="container pb-5 brand-page">
+      <!-- Section / BrandIntro：与 LOGO 延展区同为 6/6 栅格、g-2 g-lg-3，正文共用 brand-intro-copy -->
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4 p-lg-5 brand-intro-card">
+          <h2 class="h4 fw-semibold mb-0">品牌介绍</h2>
+          <p class="text-body-secondary small brand-card-kicker brand-card-kicker--intro mb-0">换盏间 · Leaf Cycle</p>
+          <div class="row g-2 g-lg-3 align-items-lg-center brand-intro-body-row">
+            <div class="col-12 col-lg-6 order-2 order-lg-1">
+              <div class="text-body-secondary brand-intro-copy pe-lg-2" style="max-width: 520px;">
+                <p style="text-indent:2em;">
+                  秉持 <strong>“以茶会友，杯盏传情”</strong> 的初心，旨在都市的喧嚣之外，开辟一处安顿心灵的 <strong>“第三空间”——「换盏间」</strong>。
+                </p>
+                <p style="text-indent:2em;">
+                  这里不只是一个物理场所，更是情绪的港湾、一段专注的时光。暂别日常匆忙，让心跳与茶香同频，感受时光缓慢流淌的静谧与安然。
+                </p>
+                <p style="text-indent:2em;">
+                  系列活动以 <strong>“交换、分享、交友”</strong> 三维度为核心，打造多维沉浸式文化社交体验。
+                </p>
+                <p style="text-indent:2em;">
+                  以<strong>“交换”</strong>为始，收获未知的惊喜与缘分；
+                </p>
+                <p style="text-indent:2em;">
+                  以<strong>“分享”</strong>为核，实现知识的碰撞与传承；
+                </p>
+                <p class="mb-0" style="text-indent:2em;">
+                  以<strong>“交友”</strong>为归，促成心灵的共鸣与连接。
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 order-1 order-lg-2 d-flex flex-column align-items-center align-items-lg-end">
+              <div class="brand-intro-visual-wrap ms-lg-0 text-center">
+                <div
+                  class="brand-inline-zoom"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/brand-intro-01.webp"
+                  data-title="换盏间 · Leaf Cycle"
+                  data-caption="品牌主视觉，可点击放大预览"
+                >
+                  <img
+                    src="../assets/img/brand/brand-intro-01.webp"
+                    class="brand-figure__img"
+                    alt="换盏间 Leaf Cycle 品牌主视觉"
+                    loading="eager"
+                    decoding="async"
+                    fetchpriority="high"
+                  />
+                </div>
+                <p class="brand-figure-caption small text-body-secondary mt-1 mb-0">品牌主视觉</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="brand-intro-palette-wrap mt-3 pt-2 pt-lg-3 border-top border-light-subtle w-100">
+            <p class="brand-palette__title brand-palette__title--intro-block">品牌标准色</p>
+            <ul class="list-unstyled brand-palette brand-palette--below w-100 mb-0 px-0" aria-label="品牌五色" role="list">
+              <li class="brand-palette__item">
+                <div class="brand-palette__chip rounded-3" style="background-color: #e7f1ea" role="img" aria-label="色样 芽雾白"></div>
+                <span class="brand-palette__hex" translate="no">#E7F1EA</span>
+                <span class="brand-palette__label">芽雾白</span>
+              </li>
+              <li class="brand-palette__item">
+                <div class="brand-palette__chip rounded-3" style="background-color: #6fa382" role="img" aria-label="色样 盏间绿"></div>
+                <span class="brand-palette__hex" translate="no">#6FA382</span>
+                <span class="brand-palette__label">盏间绿</span>
+              </li>
+              <li class="brand-palette__item">
+                <div class="brand-palette__chip brand-palette__chip--tea rounded-3" style="background-color: #473d36" role="img" aria-label="色样 茶褐"></div>
+                <span class="brand-palette__hex" translate="no">#473D36</span>
+                <span class="brand-palette__label">茶褐</span>
+              </li>
+              <li class="brand-palette__item">
+                <div class="brand-palette__chip rounded-3" style="background-color: #f4e9d8" role="img" aria-label="色样 浅杏"></div>
+                <span class="brand-palette__hex" translate="no">#F4E9D8</span>
+                <span class="brand-palette__label">浅杏</span>
+              </li>
+              <li class="brand-palette__item">
+                <div class="brand-palette__chip rounded-3" style="background-color: #df8e4a" role="img" aria-label="色样 叶橙"></div>
+                <span class="brand-palette__hex" translate="no">#DF8E4A</span>
+                <span class="brand-palette__label">叶橙</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section / LogoDesign + 延展 LOGO -->
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4 p-lg-5 brand-logo-extend-card">
+          <h2 class="h4 fw-semibold mb-0">LOGO 延展设计</h2>
+          <div class="row g-2 g-lg-3 align-items-lg-center brand-logo-extend-body-row">
+            <div class="col-12 col-lg-6 order-2 order-lg-1">
+              <div class="text-body-secondary brand-intro-copy brand-logo-extend-copy pe-lg-2" style="max-width: 520px;">
+                <p style="text-indent:2em;">
+                  主标志为<strong>两盏茶杯相交</strong>，意指品牌活动内容茶文化的交流交友。<strong>深色线条代表资深茶文化爱好者</strong>，浅颜色代表初了解茶文化的爱好者。
+                </p>
+                <p style="text-indent:2em;">
+                  延展标志则分为两款色系，绿色代表资深爱好者，橙色代表初了解爱好者。延展标志主要用于活动宣传海报以及物料方面。右侧为四组延展示意，分上下两排等比排布，可点击放大。
+                </p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 order-1 order-lg-2 d-flex flex-column align-items-center align-items-lg-end">
+              <div class="brand-logo-extend-stack w-100">
+                <div class="row g-2 g-md-3 brand-logo-extend-row brand-logo-extend-row--upper">
+                  <div class="col-6 text-center">
+                    <div
+                      class="brand-inline-zoom"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/logo-ext-02.webp"
+                      data-title="标志延展 · 交叠盏形"
+                      data-caption="交叠盏形延展示意"
+                    >
+                      <img src="../assets/img/brand/logo-ext-02.webp" class="brand-figure__img" alt="换盏间标志延展：交叠盏形" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="col-6 text-center">
+                    <div
+                      class="brand-inline-zoom"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/logo-ext-03.webp"
+                      data-title="标志延展 · 配色变体"
+                      data-caption="配色变体延展示意"
+                    >
+                      <img src="../assets/img/brand/logo-ext-03.webp" class="brand-figure__img" alt="换盏间标志延展：配色变体" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+                <div class="row g-2 g-md-3 brand-logo-extend-row brand-logo-extend-row--lower mt-2">
+                  <div class="col-6 text-center">
+                    <div
+                      class="brand-inline-zoom"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/logo-ext-06.webp"
+                      data-title="标志延展 · 辅助图形"
+                      data-caption="辅助图形延展示意"
+                    >
+                      <img src="../assets/img/brand/logo-ext-06.webp" class="brand-figure__img" alt="换盏间标志延展：辅助图形" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="col-6 text-center">
+                    <div
+                      class="brand-inline-zoom"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/logo-ext-07.webp"
+                      data-title="标志延展 · 版式组合"
+                      data-caption="版式组合延展示意"
+                    >
+                      <img src="../assets/img/brand/logo-ext-07.webp" class="brand-figure__img" alt="换盏间标志延展：版式组合" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section / IP 形象 -->
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4 p-lg-5">
+          <h2 class="h4 fw-semibold brand-page-card-title">IP 形象</h2>
+
+          <div class="row g-3 align-items-stretch brand-ip-dual-row">
+            <div class="col-12 col-lg-6 d-flex">
+              <div class="brand-ip-card brand-ip-card--yan flex-grow-1 w-100 p-2 p-md-3 d-flex flex-column">
+                <div class="text-center mb-2">
+                  <div class="brand-ip-hero-wrap mx-auto">
+                    <div
+                      class="brand-inline-zoom brand-inline-zoom--transparent"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/ip-yan-hero.webp"
+                      data-title="盏言 · IP 形象"
+                      data-caption="盏言形象介绍"
+                    >
+                      <img src="../assets/img/brand/ip-yan-hero.webp" class="brand-figure__img" alt="盏言 IP 形象立绘" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <p class="brand-figure-caption small text-body-secondary mt-1 mb-0"></p>
+                </div>
+                <h3 class="h4 fw-semibold">
+                  盏言<span class="brand-ip-pinyin" lang="en">Zhan Yan</span>
+                </h3>
+                <ul class="brand-ip-facts brand-ip-facts--yan mb-0">
+                  <li><strong>寓意</strong>：取「盏中真言」之意，代表知识、阅历与分享。</li>
+                  <li><strong>性格特点</strong>：沉稳温和，博学多识。</li>
+                  <li><strong>口头禅</strong>：「此茶工艺颇有讲究……」「不妨静心品味其韵」。</li>
+                  <li><strong>角色功能</strong>：负责茶知识科普专栏，担任交换争议的「仲裁者」，代表「专业」「信任」和「传承」。</li>
+                </ul>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6 d-flex">
+              <div class="brand-ip-card brand-ip-card--yi flex-grow-1 w-100 p-2 p-md-3 d-flex flex-column">
+                <div class="text-center mb-2">
+                  <div class="brand-ip-hero-wrap mx-auto">
+                    <div
+                      class="brand-inline-zoom brand-inline-zoom--transparent"
+                      role="button"
+                      tabindex="0"
+                      data-zoomable="true"
+                      data-zoom-fit="contain"
+                      data-src="../assets/img/brand/ip-yi-hero.webp"
+                      data-title="盏熠 · IP 形象"
+                      data-caption="盏熠形象介绍"
+                    >
+                      <img src="../assets/img/brand/ip-yi-hero.webp" class="brand-figure__img" alt="盏熠 IP 形象立绘" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <p class="brand-figure-caption small text-body-secondary mt-1 mb-0"></p>
+                </div>
+                <h3 class="h4 fw-semibold">
+                  盏熠<span class="brand-ip-pinyin" lang="en">Zhan Yi</span>
+                </h3>
+                <ul class="brand-ip-facts brand-ip-facts--yi mb-0">
+                  <li><strong>寓意</strong>：取「熠熠生辉」之意，充满活力与希望。</li>
+                  <li><strong>性格特点</strong>：活泼热情，充满好奇心，乐于助人。</li>
+                  <li><strong>口头禅</strong>：「哇！这个茶好特别！」「谢谢！」「我们交个朋友吧！」</li>
+                  <li><strong>角色功能</strong>：引导新用户，主持轻松有趣的线上活动，代表「探索」「分享」和「惊喜」。</li>
+                </ul>
+              </div>
+            </div>
+          </div>
+
+          <div class="row g-3 align-items-start brand-ip-views-dual-row mt-1 mt-lg-2">
+            <div class="col-12 col-lg-6">
+              <div class="brand-ip-views-wrap brand-ip-views-wrap--dual pt-2 pt-lg-3 border-top border-light-subtle">
+                <div
+                  class="brand-inline-zoom"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/ip-yan-views.webp"
+                  data-title="盏言 · 三视图"
+                  data-caption="正面、侧面、背面三视图"
+                >
+                  <img src="../assets/img/brand/ip-yan-views.webp" class="brand-figure__img" alt="盏言 IP 三视图：正面、侧面、背面" loading="lazy" decoding="async" />
+                </div>
+                <p class="brand-figure-caption small text-body-secondary mt-1 mb-0 text-center">盏言 · 三视图（正 / 侧 / 背）</p>
+              </div>
+            </div>
+            <div class="col-12 col-lg-6">
+              <div class="brand-ip-views-wrap brand-ip-views-wrap--dual pt-2 pt-lg-3 border-top border-light-subtle">
+                <div
+                  class="brand-inline-zoom"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/ip-yi-views.webp"
+                  data-title="盏熠 · 三视图"
+                  data-caption="正面、侧面、背面三视图"
+                >
+                  <img src="../assets/img/brand/ip-yi-views.webp" class="brand-figure__img" alt="盏熠 IP 三视图：正面、侧面、背面" loading="lazy" decoding="async" />
+                </div>
+                <p class="brand-figure-caption small text-body-secondary mt-1 mb-0 text-center">盏熠 · 三视图（正 / 侧 / 背）</p>
+              </div>
+            </div>
+          </div>
+
+          <h3 class="h5 fw-semibold brand-card-kicker brand-card-kicker--after-block">IP 形象表情包延展</h3>
+          <div class="brand-emoji-grid">
+            <div class="row g-2 g-md-3 justify-content-center">
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏言4.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏言4.webp" class="brand-emoji-grid__img" alt="盏言表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏言5.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏言5.webp" class="brand-emoji-grid__img" alt="盏言表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏言6.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏言6.webp" class="brand-emoji-grid__img" alt="盏言表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏言7.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏言7.webp" class="brand-emoji-grid__img" alt="盏言表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+            </div>
+            <div class="row g-2 g-md-3 justify-content-center mt-2">
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏熠4.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏熠4.webp" class="brand-emoji-grid__img" alt="盏熠表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏熠5.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏熠5.webp" class="brand-emoji-grid__img" alt="盏熠表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏熠6.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏熠6.webp" class="brand-emoji-grid__img" alt="盏熠表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+              <div class="col-6 col-md-3 text-center">
+                <div
+                  class="brand-inline-zoom brand-inline-zoom--transparent brand-emoji-cell"
+                  role="button"
+                  tabindex="0"
+                  data-zoomable="true"
+                  data-zoom-fit="contain"
+                  data-src="../assets/img/brand/盏熠7.webp"
+                  data-title="表情包预览"
+                  data-caption=""
+                >
+                  <img src="../assets/img/brand/盏熠7.webp" class="brand-emoji-grid__img" alt="盏熠表情包" loading="lazy" decoding="async" />
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section / 物料设计 -->
+      <section class="mb-3">
+        <div class="glass-card p-3 p-md-4 p-lg-5 brand-multi-panel">
+          <h2 class="h4 fw-semibold brand-multi-panel__title">物料设计</h2>
+          <div class="brand-material-board mt-2 mt-md-3" role="region" aria-label="物料设计展示">
+            <div class="brand-material-band brand-material-band--split">
+              <div class="brand-material-cluster">
+                <span class="brand-material-cat">杯垫</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/杯垫1.webp" data-title="杯垫" data-caption="">
+                      <img src="../assets/img/brand/杯垫1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="杯垫物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/杯垫2.webp" data-title="杯垫" data-caption="">
+                      <img src="../assets/img/brand/杯垫2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="杯垫物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="brand-material-cluster">
+                <span class="brand-material-cat">杯子</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/杯子1.webp" data-title="杯子" data-caption="">
+                      <img src="../assets/img/brand/杯子1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="杯子物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/杯子2.webp" data-title="杯子" data-caption="">
+                      <img src="../assets/img/brand/杯子2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="杯子物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band">
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">便签</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--4">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/便签1.webp" data-title="便签" data-caption="">
+                      <img src="../assets/img/brand/便签1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="便签物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/便签2.webp" data-title="便签" data-caption="">
+                      <img src="../assets/img/brand/便签2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="便签物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/便签3.webp" data-title="便签" data-caption="">
+                      <img src="../assets/img/brand/便签3.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="便签物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/便签4.webp" data-title="便签" data-caption="">
+                      <img src="../assets/img/brand/便签4.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="便签物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band brand-material-band--print-pack">
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">工牌</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--4">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/工牌1.webp" data-title="工牌" data-caption="">
+                      <img src="../assets/img/brand/工牌1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="工牌物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/工牌2.webp" data-title="工牌" data-caption="">
+                      <img src="../assets/img/brand/工牌2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="工牌物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/工牌3.webp" data-title="工牌" data-caption="">
+                      <img src="../assets/img/brand/工牌3.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="工牌物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/工牌4.webp" data-title="工牌" data-caption="">
+                      <img src="../assets/img/brand/工牌4.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="工牌物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">名片</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--4">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/名片1.webp" data-title="名片" data-caption="">
+                      <img src="../assets/img/brand/名片1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--card" alt="名片物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/名片2.webp" data-title="名片" data-caption="">
+                      <img src="../assets/img/brand/名片2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--card" alt="名片物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/名片3.webp" data-title="名片" data-caption="">
+                      <img src="../assets/img/brand/名片3.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--card" alt="名片物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/名片4.webp" data-title="名片" data-caption="">
+                      <img src="../assets/img/brand/名片4.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--card" alt="名片物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="brand-material-cluster">
+                <span class="brand-material-cat">手环</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/手环1.webp" data-title="手环" data-caption="">
+                      <img src="../assets/img/brand/手环1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="手环物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/手环2.webp" data-title="手环" data-caption="">
+                      <img src="../assets/img/brand/手环2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--sm" alt="手环物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band brand-material-band--split">
+              <div class="brand-material-cluster">
+                <span class="brand-material-cat">帆布袋</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/帆布袋1.webp?v=3" data-title="帆布袋" data-caption="">
+                      <img src="../assets/img/brand/帆布袋1.webp?v=3" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--tote" alt="帆布袋物料示意：Leaf Cycle 主图形" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/帆布袋2.webp?v=3" data-title="帆布袋" data-caption="">
+                      <img src="../assets/img/brand/帆布袋2.webp?v=3" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--tote" alt="帆布袋物料示意：Leaf Cycle 主图形" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+              <div class="brand-material-cluster">
+                <span class="brand-material-cat">飞机盒</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/飞机盒1.webp" data-title="飞机盒" data-caption="">
+                      <img src="../assets/img/brand/飞机盒1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--box" alt="飞机盒物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/飞机盒2.webp" data-title="飞机盒" data-caption="">
+                      <img src="../assets/img/brand/飞机盒2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--box" alt="飞机盒物料示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band">
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">纪念券</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--4">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/纪念券1.webp" data-title="纪念券" data-caption="">
+                      <img src="../assets/img/brand/纪念券1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--ticket" alt="纪念券示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/纪念券2.webp" data-title="纪念券" data-caption="">
+                      <img src="../assets/img/brand/纪念券2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--ticket" alt="纪念券示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/纪念券3.webp" data-title="纪念券" data-caption="">
+                      <img src="../assets/img/brand/纪念券3.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--ticket" alt="纪念券示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/纪念券4.webp" data-title="纪念券" data-caption="">
+                      <img src="../assets/img/brand/纪念券4.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--ticket" alt="纪念券示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band brand-material-band--tail-row">
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">海报</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/海报1@300x-100.webp" data-title="海报" data-caption="">
+                      <img src="../assets/img/brand/海报1@300x-100.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--poster" alt="活动海报示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/海报2@300x-100.webp" data-title="海报" data-caption="">
+                      <img src="../assets/img/brand/海报2@300x-100.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--poster" alt="活动海报示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+
+            <div class="brand-material-band brand-material-band--tail-row">
+              <div class="brand-material-cluster brand-material-cluster--block">
+                <span class="brand-material-cat">签到处</span>
+                <div class="brand-material-cluster__grid brand-material-cluster__grid--2">
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/签到处1.webp" data-title="签到处" data-caption="">
+                      <img src="../assets/img/brand/签到处1.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--regdesk" alt="签到处示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                  <div class="brand-mat-tile">
+                    <div class="brand-inline-zoom brand-mat-tile__zoom w-100" role="button" tabindex="0" data-zoomable="true" data-zoom-fit="contain" data-src="../assets/img/brand/签到处2.webp" data-title="签到处" data-caption="">
+                      <img src="../assets/img/brand/签到处2.webp" class="brand-figure__img brand-mat-tile__img brand-mat-tile__img--regdesk" alt="签到处示意" loading="lazy" decoding="async" />
+                    </div>
+                  </div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Section / 应用场景：样机瀑布流（与摄影页 masonry 同构，无小标题） -->
+      <section class="mb-2" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4 p-lg-5 brand-multi-panel">
+          <h2 class="h4 fw-semibold brand-multi-panel__title">应用场景</h2>
+          <div class="masonry masonry--native-ratio masonry--photo-flow mt-2 mt-md-3" role="region" aria-label="应用场景样机展示">
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：签到处" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展  签到处.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展  签到处.webp" alt="换盏间活动样机：签到处背景板" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：杯垫" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 杯垫.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 杯垫.webp" alt="换盏间活动样机：杯垫" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：路牌" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 路牌.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 路牌.webp" alt="换盏间活动样机：指引路牌" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：帆布袋" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 帆布袋.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 帆布袋.webp" alt="换盏间活动样机：帆布袋" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：飞机盒" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 飞机盒.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 飞机盒.webp" alt="换盏间活动样机：飞机盒包装" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：工牌与名片" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 工牌.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 工牌.webp" alt="换盏间活动样机：工牌与名片" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：海报" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 海报.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 海报.webp" alt="换盏间活动样机：海报" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：纪念券" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 纪念券.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 纪念券.webp" alt="换盏间活动样机：纪念券" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：便签" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 便签.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 便签.webp" alt="换盏间活动样机：便签" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：签到处（地铁灯箱）" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 签到处2.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 签到处2.webp" alt="换盏间活动样机：签到处灯箱" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：手环" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 手环.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 手环.webp" alt="换盏间活动样机：手环" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+            <div class="masonry-item">
+              <div class="gallery-item" role="button" aria-label="样机：纸杯" data-zoomable="true" data-zoom-series="brand-scenarios" data-zoom-fit="contain" data-src="../assets/img/brand/展 纸杯.webp" data-title="应用场景" data-caption="">
+                <div class="gallery-thumb"><img src="../assets/img/brand/展 纸杯.webp" alt="换盏间活动样机：纸杯" loading="lazy" decoding="async" /></div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div>© <span id="y"></span> Portfolio</div>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="../index.html">返回首页</a>
+            <a class="link-secondary" href="./poster.html">下一页：海报设计</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Zoom Modal (shared) -->
+    <div class="modal fade" id="zoomModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" data-zoom-title>预览</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0">
+            <div class="zoom-modal-view position-relative">
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--prev" data-zoom-prev aria-label="上一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M28 12L12 36L28 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--next" data-zoom-next aria-label="下一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M12 12L28 36L12 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-white">
+                <img data-zoom-image alt="preview" style="object-fit: cover; width:100%; height:100%;" />
+              </div>
+            </div>
+            <div class="text-body-secondary mt-2" data-zoom-caption></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!--
+      Figma HTML→Design 抓取要点（失败多为 URL 写错）：
+      1) 参数必须写在 # 后面，不能用 ?。错误：...brand.html?figmacapture=  正确：...brand.html#figmacapture=
+      2) 域名须为 mcp.figma.com，不是 fmcp.figma.com
+      3) 超时：点页面提示「改为复制」，在 Figma 的对应插件里粘贴；或换网络/VPN 后重试
+      4) 仅抓主内容可减小体积：在 # 后加 &figmaselector=brand-figma-capture-scope（对应上面 main 的 id）
+      5) 新的 captureId 需在 Cursor 里重新生成后，替换链接里两处相同 ID
+    -->
+    <script src="https://mcp.figma.com/mcp/html-to-design/capture.js" async></script>
+    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

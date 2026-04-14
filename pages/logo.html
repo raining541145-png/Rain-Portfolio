@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        var _vm = localStorage.getItem("portfolioViewMode");
+        document.documentElement.setAttribute("data-view-mode", _vm === "guest" || _vm === "recruit" ? _vm : "recruit");
+      } catch (e) {
+        document.documentElement.setAttribute("data-view-mode", "recruit");
+      }
+    </script>
+    <title>LOGO 设计 | Portfolio</title>
+    <meta name="description" content="Logo 设计：三套主视觉方案与标志表情包延展稿（WebP）" />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top app-navbar">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="../index.html">
+          Portfolio<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="topNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+            <li class="nav-item"><a class="nav-link" href="./poster.html">海报</a></li>
+            <li class="nav-item"><a class="nav-link active" data-nav href="./logo.html">Logo</a></li>
+            <li class="nav-item"><a class="nav-link" href="./ai.html">AI</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header" data-animate="in-left">
+      <div class="container">
+        <div class="breadcrumb-lite mb-2">
+          <a class="link-secondary text-decoration-none" href="../index.html">首页</a>
+          <span class="mx-2">/</span>
+          <span>Logo 设计</span>
+        </div>
+        <h1 class="section-title mb-1">Logo 设计</h1>
+        <div class="section-kicker">Logo Showcase（3 套方案）+ 标志表情包延展</div>
+      </div>
+    </header>
+
+    <main class="container pb-5 logo-page">
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">Logo Showcase</h2>
+              <div class="section-kicker">自我形象Logo设计</div>
+            </div>
+          </div>
+          <div class="logo-showcase-grid" role="list">
+            <div class="logo-showcase-grid__item" role="listitem">
+              <div
+                class="poster-star-zoom"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/logo/资源 1.webp"
+                data-title="标志 1"
+                data-zoom-series="logo-showcase"
+                aria-label="标志 1，点击查看大图"
+              >
+                <img
+                  src="../assets/img/logo/资源 1.webp"
+                  alt="Logo 方案：标志 1"
+                  class="poster-star-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="poster-star-caption">标志 1</p>
+            </div>
+            <div class="logo-showcase-grid__item" role="listitem">
+              <div
+                class="poster-star-zoom"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/logo/标志2.webp"
+                data-title="标志 2"
+                data-zoom-series="logo-showcase"
+                aria-label="标志 2，点击查看大图"
+              >
+                <img
+                  src="../assets/img/logo/标志2.webp"
+                  alt="Logo 方案：标志 2"
+                  class="poster-star-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="poster-star-caption">标志 2</p>
+            </div>
+            <div class="logo-showcase-grid__item" role="listitem">
+              <div
+                class="poster-star-zoom"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/logo/标志3.webp"
+                data-title="标志 3"
+                data-zoom-series="logo-showcase"
+                aria-label="标志 3，点击查看大图"
+              >
+                <img
+                  src="../assets/img/logo/标志3.webp"
+                  alt="Logo 方案：标志 3"
+                  class="poster-star-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <p class="poster-star-caption">标志 3</p>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">标志表情包延展</h2>
+              <div class="section-kicker">12 枚表情，可点击放大查看</div>
+            </div>
+          </div>
+          <div class="logo-board-single text-center">
+            <div
+              class="poster-star-zoom logo-board-single__zoom d-block w-100"
+              role="button"
+              tabindex="0"
+              data-zoomable="true"
+              data-zoom-fit="contain"
+              data-src="../assets/img/logo/画板 1.webp"
+              data-title="标志表情包延展"
+              aria-label="标志表情包延展，点击查看大图"
+            >
+              <img
+                src="../assets/img/logo/画板 1.webp"
+                alt="标志设计：表情包延展合集"
+                class="logo-board-single__img"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div>© <span id="y"></span> Portfolio</div>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="../index.html">返回首页</a>
+            <a class="link-secondary" href="./ai.html">下一页：AI 辅助设计</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Zoom Modal (shared) -->
+    <div class="modal fade" id="zoomModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" data-zoom-title>预览</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0">
+            <div class="zoom-modal-view position-relative">
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--prev" data-zoom-prev aria-label="上一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M28 12L12 36L28 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--next" data-zoom-next aria-label="下一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M12 12L28 36L12 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-white">
+                <img data-zoom-image alt="preview" style="object-fit: cover; width:100%; height:100%;" />
+              </div>
+            </div>
+            <div class="text-body-secondary mt-2" data-zoom-caption></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

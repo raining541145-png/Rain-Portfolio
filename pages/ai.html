@@ -1,0 +1,311 @@
+<!doctype html>
+<html lang="zh-CN">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <script>
+      try {
+        var _vm = localStorage.getItem("portfolioViewMode");
+        document.documentElement.setAttribute("data-view-mode", _vm === "guest" || _vm === "recruit" ? _vm : "recruit");
+      } catch (e) {
+        document.documentElement.setAttribute("data-view-mode", "recruit");
+      }
+    </script>
+    <title>AI 辅助设计 | Portfolio</title>
+    <meta name="description" content="AI 辅助设计：设计流程介绍与分步说明 + 展板双列（WebP）" />
+
+    <link rel="preconnect" href="https://cdn.jsdelivr.net" />
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" />
+    <link href="https://cdn.jsdelivr.net/npm/animate.css@4.1.1/animate.min.css" rel="stylesheet" />
+    <link href="../assets/css/styles.css" rel="stylesheet" />
+  </head>
+  <body>
+    <nav class="navbar navbar-expand-lg sticky-top app-navbar">
+      <div class="container">
+        <a class="navbar-brand fw-semibold" href="../index.html">
+          Portfolio<span class="brand-dot" aria-hidden="true"></span>
+        </a>
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#topNav" aria-controls="topNav" aria-expanded="false" aria-label="Toggle navigation">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+        <div class="collapse navbar-collapse" id="topNav">
+          <ul class="navbar-nav ms-auto mb-2 mb-lg-0">
+            <li class="nav-item"><a class="nav-link" href="../index.html">首页</a></li>
+            <li class="nav-item"><a class="nav-link" href="./logo.html">Logo</a></li>
+            <li class="nav-item"><a class="nav-link active" data-nav href="./ai.html">AI</a></li>
+            <li class="nav-item"><a class="nav-link" href="./picturebook.html">绘本</a></li>
+          </ul>
+        </div>
+      </div>
+    </nav>
+
+    <header class="page-header" data-animate="in-left">
+      <div class="container">
+        <div class="breadcrumb-lite mb-2">
+          <a class="link-secondary text-decoration-none" href="../index.html">首页</a>
+          <span class="mx-2">/</span>
+          <span>AI 辅助设计</span>
+        </div>
+        <h1 class="section-title mb-1">AI 辅助设计</h1>
+        <div class="section-kicker">设计流程介绍 · 展板双列</div>
+      </div>
+    </header>
+
+    <main class="container pb-5 ai-page">
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">设计流程</h2>
+            </div>
+          </div>
+          <div class="row g-3 fs-6 text-body-secondary mb-3 mb-md-0">
+            <div class="col-12 col-md-6">
+              <ol class="mb-2 mb-md-0 ps-3">
+                <li class="mb-2">
+                  <strong>项目起点：</strong>本设计以厦门写生拍摄的泉州惠安女妆糕人形象为起点，通过AI辅助与人工收敛完成IP开发。
+                </li>
+                <li class="mb-2">
+                  <strong>特征提炼：</strong>确定目标：保留惠安女短上衣、阔腿裤、斗笠、印花头巾等标志特征，转化为Q版卡通形象，赋予非遗年轻活力。
+                </li>
+                <li class="mb-2">
+                  <strong>AI生成平面形象：</strong>将拍摄图片输入AIGC平台，通过反复调整提示词（Q版、平面矢量、可爱表情等）多轮迭代，筛选出基础形象。
+                </li>
+                <li class="mb-2">
+                  <strong>二次设计与规范：</strong>手动修整线稿、统一五官与服饰比例，补全正面/侧面/背面三视图，并建立标准色。
+                </li>
+              </ol>
+            </div>
+            <div class="col-12 col-md-6">
+              <ol start="5" class="mb-2 mb-md-0 ps-3">
+                <li class="mb-2">
+                  <strong>AI生成3D模型：</strong>将平面三视图导入AI 3D工具生成初版立体形象，再手动修正体块比例与材质色彩，输出3D四视图。
+                </li>
+                <li class="mb-2">
+                  <strong>衍生内容与文创应用：</strong>基于统一形象绘制表情包、平面海报，并利用样机生成亚克力挂、手机壳、杯垫、手提袋、抱枕等十余款文创产品展示。
+                </li>
+                <li class="mb-2">
+                  <strong>输出适配：</strong>最终整理为展板，分为设计介绍、平面三视图、立体三视图、标准色、衍生物料区块。
+                </li>
+              </ol>
+              <div class="small text-body-tertiary mt-3">
+                整个过程以AI快速探索方向，以人工控制色彩、层级、一致性，将非遗元素收敛为可交付的视觉系统。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">展板</h2>
+              <div class="section-kicker">展板 1 · 展板 2</div>
+            </div>
+          </div>
+          <div class="row ai-board-grid">
+            <div class="col-12 col-md-6">
+            <figure class="ai-board-figure">
+              <div
+                class="poster-star-zoom ai-board-zoom w-100"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/ai/展板1.webp"
+                data-title="泉州惠安女 IP 形象设计展板"
+                data-zoom-series="ai-boards"
+                aria-label="泉州惠安女 IP 形象设计展板，点击查看大图"
+              >
+                <img
+                  src="../assets/img/ai/展板1.webp"
+                  alt="泉州惠安女 IP 形象设计展板"
+                  class="ai-board-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="poster-star-caption">泉州惠安女 IP 形象设计展板</figcaption>
+            </figure>
+            </div>
+            <div class="col-12 col-md-6">
+            <figure class="ai-board-figure">
+              <div
+                class="poster-star-zoom ai-board-zoom w-100"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/ai/展板2.webp"
+                data-title="泉州惠安女 IP 文创延展展板"
+                data-zoom-series="ai-boards"
+                aria-label="泉州惠安女 IP 文创延展展板，点击查看大图"
+              >
+                <img
+                  src="../assets/img/ai/展板2.webp"
+                  alt="泉州惠安女 IP 文创延展展板"
+                  class="ai-board-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="poster-star-caption">泉州惠安女 IP 文创延展展板</figcaption>
+            </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section class="mb-4" data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">设计流程</h2>
+            </div>
+          </div>
+          <div class="row g-3 fs-6 text-body-secondary mb-3 mb-md-0">
+            <div class="col-12 col-md-6">
+              <ol class="mb-2 mb-md-0 ps-3">
+                <li class="mb-2">
+                  <strong>主题与角色：</strong>本包装设计以「童年美梦」为主题，围绕儿童因 DHA 激发的无限想象力展开，通过 AI 辅助与手工合成完成四个角色包装开发。
+                </li>
+                <li class="mb-2">
+                  <strong>确定主题与风格：</strong>设定勇者、探险家、魔法师、宇航员四种梦境角色，以柔和彩铅质感为画面风格，情感基调为梦幻、童趣；
+                </li>
+                <li class="mb-2">
+                  <strong>AI 分元素生成：</strong>将主视觉（角色主体）与辅助小元素（云朵、星星、梦境道具等）分开输入 AI 生图平台，分别生成多组彩铅风格素材，避免 AI 一次性生成构图混乱；
+                </li>
+                <li class="mb-2">
+                  <strong>拼贴与画面构成：</strong>手工筛选并拼贴主视觉与小元素，调整前后层次与色彩关系，形成统一且富有故事感的包装插画；
+                </li>
+              </ol>
+            </div>
+            <div class="col-12 col-md-6">
+              <ol start="5" class="mb-2 mb-md-0 ps-3">
+                <li class="mb-2">
+                  <strong>刀版图与版面设计：</strong>根据牛奶盒与牛奶箱的实际尺寸（盒展开 184×150mm，箱外层 260.6×250.6×126mm 等）绘制刀版线框图，设定 5mm 出血线，并将插画与品牌标识、产品信息合理编排至各面；
+                </li>
+                <li class="mb-2">
+                  <strong>色彩规范：</strong>建立标准色盘（浅蓝、淡紫、米黄、粉绿等），外包装统一采用干净温馨的浅蓝色系，内盒保留孩子缤纷的想象力色彩，形成「外呵护、内梦幻」的对比；
+                </li>
+                <li class="mb-2">
+                  <strong>3D 建模渲染：</strong>将完成的设计图导入 Blender，建立牛奶盒与牛奶箱的立体模型，对应结构贴图并设置柔和灯光，渲染出组合展示图用于最终展板。
+                </li>
+              </ol>
+              <div class="small text-body-tertiary mt-3">
+                整个过程以 AI 快速产出风格化素材，以人工控制拼贴、刀版与版面逻辑，并通过 3D 渲染展示包装效果。
+              </div>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section data-animate="in-left">
+        <div class="glass-card p-3 p-md-4">
+          <div class="d-flex align-items-end justify-content-between flex-wrap gap-2 mb-3">
+            <div>
+              <h2 class="h4 fw-semibold mb-0">展板</h2>
+              <div class="section-kicker">展板 3 · 展板 4</div>
+            </div>
+          </div>
+          <div class="row ai-board-grid">
+            <div class="col-12 col-md-6">
+            <figure class="ai-board-figure">
+              <div
+                class="poster-star-zoom ai-board-zoom w-100"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/ai/展板3.webp"
+                data-title="伊利 QQ 星美梦系列 · 包装刀模展板"
+                data-zoom-series="ai-boards"
+                aria-label="伊利 QQ 星美梦系列包装刀模展板，点击查看大图"
+              >
+                <img
+                  src="../assets/img/ai/展板3.webp"
+                  alt="伊利 QQ 星美梦系列包装刀模展板"
+                  class="ai-board-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="poster-star-caption">伊利 QQ 星美梦系列 · 包装刀模展板</figcaption>
+            </figure>
+            </div>
+            <div class="col-12 col-md-6">
+            <figure class="ai-board-figure">
+              <div
+                class="poster-star-zoom ai-board-zoom w-100"
+                role="button"
+                tabindex="0"
+                data-zoomable="true"
+                data-zoom-fit="contain"
+                data-src="../assets/img/ai/展板4.webp"
+                data-title="伊利 QQ 星美梦系列 · 包装展示展板"
+                data-zoom-series="ai-boards"
+                aria-label="伊利 QQ 星美梦系列包装展示展板，点击查看大图"
+              >
+                <img
+                  src="../assets/img/ai/展板4.webp"
+                  alt="伊利 QQ 星美梦系列包装展示展板"
+                  class="ai-board-img"
+                  loading="lazy"
+                  decoding="async"
+                />
+              </div>
+              <figcaption class="poster-star-caption">伊利 QQ 星美梦系列 · 包装展示展板</figcaption>
+            </figure>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <footer class="footer">
+        <div class="d-flex flex-wrap align-items-center justify-content-between gap-2">
+          <div>© <span id="y"></span> Portfolio</div>
+          <div class="d-flex gap-3">
+            <a class="link-secondary" href="../index.html">返回首页</a>
+            <a class="link-secondary" href="./picturebook.html">下一页：绘本</a>
+          </div>
+        </div>
+      </footer>
+    </main>
+
+    <!-- Zoom Modal (shared) -->
+    <div class="modal fade" id="zoomModal" tabindex="-1" aria-hidden="true">
+      <div class="modal-dialog modal-dialog-centered modal-lg">
+        <div class="modal-content glass-card">
+          <div class="modal-header border-0">
+            <h5 class="modal-title" data-zoom-title>预览</h5>
+            <button type="button" class="btn-close" data-bs-dismiss="modal" aria-label="Close"></button>
+          </div>
+          <div class="modal-body pt-0">
+            <div class="zoom-modal-view position-relative">
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--prev" data-zoom-prev aria-label="上一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M28 12L12 36L28 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <button type="button" class="zoom-modal-nav zoom-modal-nav--next" data-zoom-next aria-label="下一张" hidden>
+                <svg class="zoom-modal-nav__icon" viewBox="0 0 40 72" width="40" height="72" fill="none" xmlns="http://www.w3.org/2000/svg" aria-hidden="true" focusable="false">
+                  <path d="M12 12L28 36L12 60" stroke="currentColor" stroke-width="4.25" stroke-linecap="round" stroke-linejoin="round" />
+                </svg>
+              </button>
+              <div class="ratio ratio-16x9 rounded-4 overflow-hidden border border-white">
+                <img data-zoom-image alt="preview" style="object-fit: cover; width:100%; height:100%;" />
+              </div>
+            </div>
+            <div class="text-body-secondary mt-2" data-zoom-caption></div>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <script>document.getElementById("y").textContent = new Date().getFullYear();</script>
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="../assets/js/main.js"></script>
+  </body>
+</html>
+

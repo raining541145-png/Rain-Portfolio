@@ -1,0 +1,22 @@
+本目录为静态个人作品集站点，可直接推送到 GitHub，并用 GitHub Pages 托管。
+
+【目录说明】
+  index.html          网站首页（入口）
+  pages/              各分类子页面（绘本、插画、摄影、海报、品牌、Logo、AI 等）
+  assets/css/         全站样式
+  assets/js/          全站脚本（导航、模态、首页装饰花等）
+  assets/img/         图片资源，按作品类型分子文件夹（picturebook、illustration 等）
+  scripts/            本地维护用 Node 脚本（WebP 转换等），不参与线上页面运行
+  package.json        仅为 scripts 提供 sharp 依赖；浏览站点无需执行 npm install
+
+【上传到 GitHub】
+  1. 在 GitHub 新建空仓库，不要勾选添加 README（若已勾选也可）。
+  2. 在本文件夹内 git init → git add . → git commit → git remote add → git push。
+  3. 开启 GitHub Pages：仓库 Settings → Pages → Build and deployment → Source 选 Deploy from a branch → Branch 选 main 与 /(root) → Save。
+  4. 几分钟后可通过 https://<你的用户名>.github.io/<仓库名>/ 访问（若仓库名为 username.github.io 则根域即首页）。
+
+【本地预览】
+  用 VS Code Live Server、或 npx serve .、或直接双击 index.html（部分浏览器对 file:// 有限制，建议用本地 HTTP）。
+
+【备注】
+  未包含 favicon.ico；浏览器控制台可能出现 404，不影响使用。需要时可自行在根目录添加 favicon 并在 index.html 的 <head> 中用 <link rel="icon" href="..."> 引用。

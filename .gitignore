@@ -1,0 +1,11 @@
+# 依赖（仅 scripts 转图工具需要；站点静态页本身不依赖）
+node_modules/
+
+# 系统与编辑器
+.DS_Store
+Thumbs.db
+Desktop.ini
+*.log
+
+# 本地工具配置（若以后在仓库内放 Cursor 配置可取消注释）
+# .cursor/
