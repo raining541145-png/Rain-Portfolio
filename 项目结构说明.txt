@@ -1,4 +1,8 @@
-本目录为静态个人作品集站点，可直接推送到 GitHub，并用 GitHub Pages 托管。
+本目录为静态个人作品集站点，可直接推送到 GitHub，并用 GitHub Pages 或 Vercel 托管。
+
+更详细的新手步骤（含 Git 安装、GitHub 建库、令牌登录、Vercel 导入）请打开同文件夹中的：
+  新手部署全流程说明.md
+若推送到 GitHub，仓库首页还会显示 README.md 中的简要说明与链接。
 
 【目录说明】
   index.html          网站首页（入口）
